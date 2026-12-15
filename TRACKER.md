@@ -1,9 +1,26 @@
-| Task | Sprint | h | Dependencies | State | PR / Evidence |
+| Task | Milestone | Sprint | Dependencies | Status | Evidence |
 |---|---|---|---|---|---|
-| [DB01](BACKLOG.md#db01) | S01 | 4 | — | Planned | — |
-| [DB02](BACKLOG.md#db02) | S01 | 4 | DB01 | Planned | — |
-| [DB03](BACKLOG.md#db03) | S01 | 4 | DB02 | Planned | — |
-| [DB04](BACKLOG.md#db04) | S01 | 6 | DB03 | Planned | — |
-| [DB05](BACKLOG.md#db05) | S02 | 6 | DB04 | Planned | — |
-| [DB06](BACKLOG.md#db06) | S02 | 6 | DB05 | Planned | — |
-| [DB07](BACKLOG.md#db07) | S02 | 6 | DB06 | Planned | — |
+| [DBE01](BACKLOG.md#dbe01) | M1 | E01 | — | Planned | — |
+| [DBE02](BACKLOG.md#dbe02) | M1 | E01 | DBE01 | Planned | — |
+| [DBE03](BACKLOG.md#dbe03) | M1 | E02 | DBE02 | Planned | — |
+| [DBE04](BACKLOG.md#dbe04) | M1 | E02 | DBE03 | Planned | — |
+| [DBE05](BACKLOG.md#dbe05) | M2 | E03 | DBE04 | Planned | — |
+| [DBE06](BACKLOG.md#dbe06) | M2 | E03 | DBE05 | Planned | — |
+| [DBE07](BACKLOG.md#dbe07) | M2 | E04 | DBE06 | Planned | — |
+| [DBE08](BACKLOG.md#dbe08) | M2 | E04 | DBE07 | Planned | — |
+| [DBE09](BACKLOG.md#dbe09) | M2 | E05 | DBE08 | Planned | — |
+| [DBE10](BACKLOG.md#dbe10) | M3 | E05 | DBE09 | Planned | — |
+| [DBE11](BACKLOG.md#dbe11) | M3 | E06 | DBE10 | Planned | — |
+| [DBE12](BACKLOG.md#dbe12) | M3 | E06 | DBE11 | Planned | — |
+| [DBE13](BACKLOG.md#dbe13) | M3 | E07 | DBE12 | Planned | — |
+| [DBE14](BACKLOG.md#dbe14) | M3 | E07 | DBE13 | Planned | — |
+| [DBE15](BACKLOG.md#dbe15) | M3 | E08 | DBE14 | Planned | — |
+| [DBE16](BACKLOG.md#dbe16) | M4 | E08 | DBE15 | Planned | — |
+| [DBE17](BACKLOG.md#dbe17) | M4 | E09 | DBE16 | Planned | — |
+| [DBE18](BACKLOG.md#dbe18) | M4 | E09 | DBE17 | Planned | — |
+| [DBE19](BACKLOG.md#dbe19) | M4 | E10 | DBE18 | Planned | — |
+| [DBE20](BACKLOG.md#dbe20) | M4 | E10 | DBE19 | Planned | — |
+| [DBE21](BACKLOG.md#dbe21) | M5 | E11 | DBE20 | Planned | — |
+| [DBE22](BACKLOG.md#dbe22) | M5 | E11 | DBE21 | Planned | — |
+| [DBE23](BACKLOG.md#dbe23) | M5 | E12 | DBE22 | Planned | — |
+| [DBE24](BACKLOG.md#dbe24) | M5 | E12 | DBE23 | Planned | — |

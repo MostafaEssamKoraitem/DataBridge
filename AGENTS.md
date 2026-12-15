@@ -1,23 +1,13 @@
-# DataBridge
+# DataBridge agent entry point
 
-اقرأ [القواعد العامة](TEAM.md) وكل ملفات المعايير قبل البدء.
+Read TEAM.md, PRODUCT.md, COMPETITORS.md, MILESTONES.md, BACKLOG.md and TRACKER.md before implementing a task. Work on the next eligible DBE task. The old DB01–DB07 plan is archived in BASELINE-V01.md. It must not be used as the current product scope.
 
-المصدر والهدف نسختان ثابتتان للقراءة. قاعدة Control وحدها تقبل سجلات التشغيل. إدخال الأداة ملف تعريف بأسماء موثوقة. مخرجاتها تقرير وحزمة مراجعة. لا تتصل ببيانات العمل.
+## Engineering rules
 
-Frozen A + B → Ordered readers → Merge → Control DB → ZIP
+Preserve existing work. Keep the offline preview working while implementing real providers. Use SOLID at verified boundaries, typed domain rules and EF Core with LINQ for control data. Streaming and bulk operations may use tested SQL adapters. Record algorithmic complexity and database query plans. Never claim competing feature parity from a roadmap alone.
 
-## S01 • أول مقارنة صحيحة للقراءة فقط
+Each task needs deterministic business tests, cross-scope denial tests, failure recovery and evidence. Use conventional commits and fill TRACKER after merge. Keep SQL database migrations owned by Infrastructure. Never apply migrations to user source/target databases. Database connection testing is not authority to alter those databases.
 
-- [DB01 • بيئة مقارنة معزولة](BACKLOG.md#db01)
-- [DB02 • عقد الأعمدة والمفتاح](BACKLOG.md#db02)
-- [DB03 • قارئ دفعات مرتب](BACKLOG.md#db03)
-- [DB04 • محرك فروق متدفق](BACKLOG.md#db04)
+Compare Only, Generate SQL, Generate Bundle, Direct Apply and Apply Bundle are separate user-selected modes. Default to Compare Only. Enforce deletion, conflict, approval and environment policies server-side. Before-image rollback has explicit limits under concurrent writers and trigger side effects.
 
-## S02 • استعادة موثوقة وإصدار بقياسات
-
-- [DB05 • استئناف بعد الانقطاع](BACKLOG.md#db05)
-- [DB06 • حزمة إصلاح للمراجعة](BACKLOG.md#db06)
-- [DB07 • قياس وإصدار الأداة](BACKLOG.md#db07)
-
-
-Read [engineering rules](TEAM.md) before edits. Use [TRACKER.md](TRACKER.md) and update the evidence column after verification. The offline sample is not a completed backlog item.
+Record observed command results, unexecuted tests and blocked dependencies in the PR. Do not set tasks Done when only scaffold exists.

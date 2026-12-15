@@ -1,6 +1,6 @@
 # DataBridge
 
-Compare two ordered sets of synthetic row keys.
+Enterprise SQL Server data and schema comparison, reviewed patch generation and controlled synchronization.
 
 **Foundation preview** • ASP.NET Core 10 · Angular 21 · SQL Server
 
@@ -31,3 +31,7 @@ Create a disposable database named `DataBridgeDemo` and apply [001_demo.sql](dat
 ## Contributing
 
 Start at [DB01](BACKLOG.md#db01). Follow [engineering rules](TEAM.md) and [review checklist](PR.md). Scope changes to one use case and include the task ID and evidence in the pull request.
+
+## Enterprise roadmap
+
+See [product scope](PRODUCT.md), [competitor baseline](COMPETITORS.md), [milestones](MILESTONES.md) and the replacement [backlog](BACKLOG.md). The implemented sample is still an in-memory foundation. Enterprise features are planned. The previous four-week target is superseded.
