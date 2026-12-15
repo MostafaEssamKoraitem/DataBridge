@@ -1,0 +1,32 @@
+name: Verify foundation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: dotnet build backend -c Release
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run build
+        working-directory: frontend
+      - name: Check the demo API
+        run: |
+          dotnet run --project backend --no-build -c Release --urls http://localhost:5201 > api.log 2>&1 &
+          api=$!
+          trap 'kill "$api" || true' EXIT
+          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://localhost:5201/health/live || { cat api.log; exit 1; }
+          python3 tests/smoke.py
