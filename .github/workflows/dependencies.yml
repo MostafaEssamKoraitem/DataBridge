@@ -1,0 +1,48 @@
+name: Dependency checks
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 4 * * 1'
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+  audit:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: dotnet restore backend
+      - name: NuGet vulnerability report
+        run: dotnet list backend package --vulnerable --include-transitive > nuget-audit.txt
+      - name: npm vulnerability report
+        working-directory: frontend
+        run: |
+          npm audit --json > ../npm-audit.json || result=$?
+          if [ "${result:-0}" -gt 1 ]; then exit "$result"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dependency-audit
+          path: |
+            nuget-audit.txt
+            npm-audit.json
+          retention-days: 7
