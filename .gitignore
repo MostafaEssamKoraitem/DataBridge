@@ -1,0 +1,12 @@
+bin/
+obj/
+node_modules/
+dist/
+.angular/
+.env*
+*.user
+.vs/
+*.bak
+*.mdf
+*.pfx
+appsettings.*.json
