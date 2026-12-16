@@ -35,3 +35,7 @@ The integration executable accepts only localhost,14333 and the named DataBridge
 ## Remaining DBE01-B work
 
 Implement trusted OIDC identity, active membership, scoped creation, idempotency and safe DTO responses before exposing database writes. Then test cross-workspace denial, token expiration and retries against real SQL. Real provider connectivity, TLS errors, secret-store integration, browser E2E and performance evidence remain open. DBE01 and M1 must stay open.
+
+## Observed CI result • 17 December 2026
+
+[Run 49904967348](https://github.com/MostafaEssamKoraitem/DataBridge/actions/runs/49904967348) passed. The live log reports 20 control model checks and 6 SQL Server migration, isolation and uniqueness checks passed. PR #14 is merged as 550539f. This validates the isolated initial migration and query scenarios. Backup restore and production operation remain unverified.

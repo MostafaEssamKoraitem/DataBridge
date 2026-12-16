@@ -28,7 +28,7 @@
 
 ## DBE01-A • Stateless draft validation
 
-Status — Implemented and locally tested. Parent DBE01 remains In progress.
+Status — Merged in PR #14 and verified in CI. Parent DBE01 remains In progress.
 
 Branch — [feat/dbe01-draft-validation](https://github.com/MostafaEssamKoraitem/DataBridge/tree/feat/dbe01-draft-validation)
 History — [feature commits](https://github.com/MostafaEssamKoraitem/DataBridge/commits/feat/dbe01-draft-validation)
@@ -46,3 +46,12 @@ Implemented foundation; parent DBE01 remains In progress. See [model, migration 
 Continued [PR #14](https://github.com/MostafaEssamKoraitem/DataBridge/pull/14) on feat/dbe01-draft-validation. Tests cover 20 offline domain/model/SQL assertions. Verify foundation adds 6 isolated SQL Server execution checks. Final Actions are the authority for those integration checks. No control database runtime registration or write API is enabled.
 
 Next — DBE01-B2 trusted identity and active workspace membership, then scoped writes and idempotency. DBE02 remains blocked by incomplete DBE01.
+
+
+### Verified integration • 17 December 2026
+
+PR #14 merged as [550539f](https://github.com/MostafaEssamKoraitem/DataBridge/commit/550539f605c22ef17bb75aae28f69796eac559b3). DBE01-A and DBE01-B1 are integrated. Parent DBE01 stays In progress.
+
+[Verify foundation](https://github.com/MostafaEssamKoraitem/DataBridge/actions/runs/49904967348) passed on final feature commit bd0209a. Its log confirms 20 offline control checks and 6 actual SQL Server migration/isolation/uniqueness checks. The 21 draft checks, API smoke, 5 HTTP checks and Angular build passed too. All 8 PR checks passed; the scheduled/manual audit job was skipped by design. CodeQL and dependency review passed.
+
+No production database was changed. Next eligible work remains DBE01-B2 identity/membership and scoped idempotent writes. Restore rehearsal and provider connectivity are not complete.
