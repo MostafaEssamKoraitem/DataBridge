@@ -1,6 +1,6 @@
 | Task | Milestone | Sprint | Dependencies | Status | Evidence |
 |---|---|---|---|---|---|
-| [DBE01](BACKLOG.md#dbe01) | M1 | E01 | — | Planned | — |
+| [DBE01](BACKLOG.md#dbe01) | M1 | E01 | — | In progress | DBE01-A below |
 | [DBE02](BACKLOG.md#dbe02) | M1 | E01 | DBE01 | Planned | — |
 | [DBE03](BACKLOG.md#dbe03) | M1 | E02 | DBE02 | Planned | — |
 | [DBE04](BACKLOG.md#dbe04) | M1 | E02 | DBE03 | Planned | — |
@@ -24,3 +24,16 @@
 | [DBE22](BACKLOG.md#dbe22) | M5 | E11 | DBE21 | Planned | — |
 | [DBE23](BACKLOG.md#dbe23) | M5 | E12 | DBE22 | Planned | — |
 | [DBE24](BACKLOG.md#dbe24) | M5 | E12 | DBE23 | Planned | — |
+
+
+## DBE01-A • Stateless draft validation
+
+Status — Implemented and locally tested. Parent DBE01 remains In progress.
+
+Branch — [feat/dbe01-draft-validation](https://github.com/MostafaEssamKoraitem/DataBridge/tree/feat/dbe01-draft-validation)
+History — [feature commits](https://github.com/MostafaEssamKoraitem/DataBridge/commits/feat/dbe01-draft-validation)
+Evidence — [contract, decision and test commands](DBE01-DRAFTS.md)
+
+21 pure policy checks, backend Release build with warnings as errors, Angular production build, existing smoke and 5 new HTTP acceptance checks passed locally on 16 December 2026. The workflow now runs the policy executable. Check the feature commit's Actions before merge.
+
+Next — DBE01-B trusted identity/workspace scope and EF ControlDbContext migration. Persist profiles only with server-resolved ownership. Then implement connection test with destination allowlist, TLS and idempotency evidence. DBE02 is not yet eligible.
