@@ -56,3 +56,8 @@ See [product scope](PRODUCT.md), [competitor baseline](COMPETITORS.md), [milesto
 ## Connection draft validation
 
 The feature branch adds a stateless connection-draft form and HTTP validation. See [contract and limitations](DBE01-DRAFTS.md). Run `dotnet run --project PolicyChecks.csproj -c Release` for 21 policy checks. SQL connection testing and persistence remain planned.
+
+
+## Control database foundation
+
+See [DBE01-B1](DBE01-CONTROL.md) for the isolated EF model, migration, query rules and recovery limitations. Run `dotnet run --project tests/ControlChecks -c Release` for offline model checks. CI additionally executes checks on disposable SQL Server. Runtime persistence awaits trusted identity and membership.
