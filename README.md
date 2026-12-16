@@ -51,3 +51,13 @@ Start at [DBE01](BACKLOG.md#dbe01). Follow [engineering rules](TEAM.md) and [rev
 
 See [product scope](PRODUCT.md), [competitor baseline](COMPETITORS.md), [milestones](MILESTONES.md) and the replacement [backlog](BACKLOG.md). The implemented sample is still an in-memory foundation. Enterprise features are planned. The previous four-week target is superseded.
 
+
+
+## Connection draft validation
+
+The feature branch adds a stateless connection-draft form and HTTP validation. See [contract and limitations](DBE01-DRAFTS.md). Run `dotnet run --project PolicyChecks.csproj -c Release` for 21 policy checks. SQL connection testing and persistence remain planned.
+
+
+## Control database foundation
+
+See [DBE01-B1](DBE01-CONTROL.md) for the isolated EF model, migration, query rules and recovery limitations. Run `dotnet run --project tests/ControlChecks -c Release` for offline model checks. CI additionally executes checks on disposable SQL Server. Runtime persistence awaits trusted identity and membership.
