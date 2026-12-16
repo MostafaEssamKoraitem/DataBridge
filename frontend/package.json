@@ -3,8 +3,8 @@
   "version": "0.0.1",
   "private": true,
   "dependencies": {
-    "@angular/build": "21.2.33",
-    "@angular/cli": "21.2.33",
+    "@angular/build": "22.3.2",
+    "@angular/cli": "22.3.2",
     "@angular/common": "21.2.27",
     "@angular/compiler": "21.2.27",
     "@angular/compiler-cli": "21.2.27",
