@@ -8,7 +8,7 @@
     "@angular/common": "21.2.27",
     "@angular/compiler": "21.2.27",
     "@angular/compiler-cli": "21.2.27",
-    "@angular/core": "21.2.27",
+    "@angular/core": "22.3.3",
     "@angular/platform-browser": "21.2.27",
     "rxjs": "7.8.2",
     "tslib": "2.9.1",
